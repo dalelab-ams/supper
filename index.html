@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dale Reggaeton at SUPPER Project</title>
+<meta name="claude:search" content="3D walkthrough of a club room decorated for an old-school reggaeton night, from the entrance to the DJ booth, with and without decoration, and a numbered floor plan of the decoration. Dark purple page with blue neon and yellow.">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Dale Reggaeton at SUPPER">
+<meta property="og:description" content="Project proposal: an old-school reggaeton night, in 3D.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Figtree:wght@400;600;800&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#190a35;--ink:#fff;--azul:#12b5ff;--amar:#ffd21f;--sua:#d9cdf2;--linea:#4b3480}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Bowlby One",Impact,sans-serif;font-weight:400;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(22px,3.4vw,38px)}h2{font-size:clamp(26px,4vw,42px)}h3{margin:0;font-size:18px}
+#escena{position:relative;height:100svh;min-height:520px;background:#07060c;overflow:hidden}
+#escena canvas{display:block;touch-action:pan-y;cursor:grab}
+#tit{position:absolute;left:16px;top:16px;max-width:min(560px,calc(100% - 32px));pointer-events:none;text-shadow:0 2px 14px #000}
+#tit p{margin:6px 0 0;font-size:15px}
+#carga{position:absolute;inset:0;display:grid;place-items:center;font-size:18px}
+#mandos{position:absolute;left:0;right:0;bottom:0;padding:44px 12px 14px;background:linear-gradient(#0000,#000c);display:grid;gap:8px;justify-items:center}
+.fila{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
+button{font:600 15px Figtree,system-ui,sans-serif;min-height:44px;padding:0 14px;border:1.5px solid #fff8;border-radius:8px;background:#12082acc;color:#fff;cursor:pointer;touch-action:manipulation}
+button[aria-pressed=true]{background:var(--azul);border-color:var(--azul);color:#04122b}
+#tour,#copiar{background:var(--amar);border-color:var(--amar);color:#1a1000}
+button:focus-visible,a:focus-visible{outline:3px solid var(--amar);outline-offset:2px}
+section{padding:64px 16px}section>div{max-width:1240px;margin:auto}
+#compra .dos{display:grid;grid-template-columns:minmax(0,380px) minmax(0,1fr);gap:48px;margin-top:32px;align-items:start}
+#plano{position:sticky;top:16px;margin:0}#plano svg{width:100%;max-height:calc(100vh - 80px);display:block}
+#plano text{font:600 12px Figtree,system-ui,sans-serif;fill:#fff}#plano .n{font-size:15px;font-weight:800;fill:#1a1000;text-anchor:middle}
+figcaption,.nota{font-size:14px;color:var(--sua)}
+ol{list-style:none;margin:0;padding:0}
+li.it{display:grid;grid-template-columns:38px minmax(0,1fr) auto;gap:4px 14px;padding:18px 0;border-top:1px solid var(--linea)}
+.it b.n{width:34px;height:34px;border-radius:50%;background:var(--amar);color:#1a1000;display:grid;place-items:center;font-weight:800}
+.it .eu{font-weight:800;font-size:18px;white-space:nowrap}.it p{margin:2px 0;color:var(--sua)}.it .de{grid-column:2/-1}.it code{font:14px ui-monospace,Menlo,monospace;color:var(--azul);overflow-wrap:anywhere}
+.tot{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:20px}
+.tot div{background:var(--azul);color:#04122b;padding:18px}.tot div+div{background:var(--amar);color:#1a1000}.tot strong{display:block;font:400 clamp(22px,3vw,32px)/1.1 "Bowlby One",Impact,sans-serif}
+#idea{background:#0f5fe0}#idea p{max-width:62ch;font-size:18px;margin:16px 0 0}#ojo{background:#0f5fe0}#ojo ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:24px 36px;padding:0;margin:28px 0 0;list-style:none}#ojo p{margin:4px 0 0}
+pre{white-space:pre-wrap;background:#0d0420;padding:18px;border-radius:8px;font:15px/1.5 ui-monospace,Menlo,monospace;margin:18px 0}
+a{color:var(--amar)}
+@media(max-width:820px){#compra .dos{grid-template-columns:minmax(0,1fr)}#plano{position:static;max-width:360px;margin:auto}button{padding:0 9px;font-size:13px}#mandos .fila{gap:6px}#mandos{gap:6px}}
+</style></head><body>
+<div id="escena"><div id="carga">Building the room…</div>
+<div id="tit"><h1>Dale Reggaeton at SUPPER</h1><p><strong>Project proposal: an old-school reggaeton night</strong></p><p>Drag to look around. Move with the arrow keys or the buttons.</p></div>
+<div id="mandos">
+<div class="fila"><button id="tour">Start tour</button><button id="deco" aria-pressed="true">Decorated</button><button id="gente" aria-pressed="true">People</button><button id="ad" aria-label="Move forward">Forward</button><button id="at" aria-label="Move back">Back</button></div>
+<div class="fila" id="paradas"><button data-p="entrada">Entrance</button><button data-p="photocall">Photo wall</button><button data-p="cocina">Colmado</button><button data-p="sala">Main room</button><button data-p="pista">Dance floor</button><button data-p="cabina">DJ booth</button><button data-p="balcon">Balcony</button></div>
+</div></div>
+
+<section id="idea"><div><h2>The project</h2><p>Dale Reggaeton brings the classic reggaeton era to SUPPER. Guests walk in through a Caribbean street from 2004: a photo wall at the entrance, a corner shop in the kitchen, and a main room full of cassettes, flags and giant boomboxes.</p><p>The decoration can be taken down after the night, and it uses the room as it is.</p></div></section>
+<section id="compra"><div><h2>What goes where</h2>
+<div class="dos"><figure id="plano"><svg viewBox="0 0 380 1130" role="img" aria-label="Floor plan with the numbered decoration"></svg><figcaption>Indicative plan. The layout is based on photos and the design studio’s description of the room. Measurements are approximate and the entrance hall is assumed.</figcaption></figure>
+<div><ol id="lista"></ol><p class="nota">Everything stands on its own feet or is tied on. Nothing is drilled into the building.</p></div></div></div></section>
+
+<script>{
+const D=[[1,'Logo neon','1.5 m wide, on its own stand. The first thing guests see.','entrada'],
+[2,'Photo wall','3 × 2.3 m fabric wall with a Caribbean street at sunset and cassettes.','photocall'],
+[3,'Colmado Dale','Striped awning and printed front on the kitchen counter, like a Caribbean corner shop.','cocina'],
+[4,'Latin flags','Puerto Rico, Panama, Dominican Republic, Colombia and Venezuela, tied to the columns and the balcony.','balcon'],
+[5,'Projected walls','The logo, cassettes and the street on the white wall panels, using projectors.','sala'],
+[6,'Two giant inflatable boomboxes','1.8 m each, one on each side of the DJ.','pista'],
+[7,'DJ booth cover and second logo neon','Printed cover with speakers and the logo, plus a 1.5 m neon behind the DJ.','pista'],
+[8,'Coloured cushion covers','Mixed with the white cushions on the sofas.','sala'],
+[9,'Glasses and bandanas','Given to the first guests at the Colmado.','cocina']];
+const q=i=>document.getElementById(i);
+q('lista').innerHTML=D.map(([n,t,d,p])=>`<li class="it"><b class="n">${n}</b><h3>${t}</h3><div class="de"><p>${d}</p><button data-p="${p}">View in 3D</button></div></li>`).join('');
+// plano: 36 px por metro, cabina arriba
+const X=x=>(x+4)*36+46,Y=z=>(z+12)*36+16,r=(x,z,w,d,c,o='')=>`<rect x="${X(x-w/2)}" y="${Y(z-d/2)}" width="${w*36}" height="${d*36}" fill="${c}" ${o}/>`,tx=(x,z,s,o='text-anchor="middle"')=>`<text x="${X(x)}" y="${Y(z)}" ${o}>${s}</text>`,nu=(x,z,n)=>`<circle cx="${X(x)}" cy="${Y(z)}" r="13" fill="#ffd21f"/><text class="n" x="${X(x)}" y="${Y(z)+5}">${n}</text>`;
+let s=`<path d="M${X(-4)} ${Y(12)}V${Y(-8)}A144 144 0 0 1 ${X(4)} ${Y(-8)}V${Y(12)}H${X(3)}V${Y(18)}H${X(-3)}V${Y(12)}Z" fill="#2c1758" stroke="#fff" stroke-width="5"/>`;
+for(let i=0;i<14;i++)for(let j=0;j<16;j++)if((i+j)%2)s+=`<rect x="${X(-4)+3+i*20.1}" y="${Y(5)+j*15.75}" width="20.1" height="15.75" fill="#ffffff1c"/>`;
+s+=`<path d="M${X(-4)} ${Y(-7.2)}H${X(4)}" stroke="#fff8" stroke-width="2"/>`+r(-3.2,-1.2,1.5,11.2,'#0f0820')+r(3.2,1.9,1.5,5,'#0f0820')+r(2.5,-3.6,.65,5,'#e9e7e6')+r(3.75,-3.6,.3,4.4,'#8d9099')+r(-2.9,8.4,1.2,4.6,'#0f0820')+r(2.9,8.4,1.1,4.6,'#e9e7e6')+r(.35,-7.1,3.3,.5,'#12b5ff')+r(-2.7,-8.7,1.6,.45,'#ff2f8e',`transform="rotate(-14 ${X(-2.7)} ${Y(-8.7)})"`)+r(2.8,-8.7,1.6,.45,'#ff2f8e',`transform="rotate(14 ${X(2.8)} ${Y(-8.7)})"`)+r(.35,-9.1,2.2,.14,'#ff9ccb')+r(-2.8,15,.16,3,'#ffd21f')+r(1.95,12.4,1.7,.16,'#12b5ff')+r(-2.2,8.4,.2,4.6,'#ff2f8e');
+s+=`<path d="M${X(-3.8)} ${Y(4.4)}V${Y(-8)}A137 137 0 0 1 ${X(3.8)} ${Y(-8)}V${Y(4.4)}" fill="none" stroke="#ff2f8e" stroke-width="5" stroke-dasharray="10 5"/><path d="M${X(-3.9)} ${Y(4.8)}H${X(3.9)}" stroke="#ffd21f" stroke-width="4" stroke-dasharray="7 5"/>`;
+for(const x of[-1.5,1.5])s+=`<circle cx="${X(x)}" cy="${Y(4.8)}" r="8" fill="#fff"/>`;
+s+=tx(0,-.6,'DANCE FLOOR')+tx(0,-7.9,'DJ booth')+tx(0,9.2,'Kitchen')+tx(0,9.7,'(balcony above)')+tx(.4,15.4,'Entrance hall')+tx(0,17.5,'ENTRANCE')+`<text transform="translate(${X(-3.1)} ${Y(1.5)}) rotate(-90)">Sofas</text><text transform="translate(${X(3.3)} ${Y(3)}) rotate(-90)">Sofas</text><text transform="translate(${X(2.6)} ${Y(-2.9)}) rotate(-90)" style="fill:#1a1000">Bar</text><text transform="translate(${X(3)} ${Y(9)}) rotate(-90)" style="fill:#1a1000">Bar</text>`;
+s+=nu(1.95,13.2,1)+nu(-2.1,15,2)+nu(-2.2,7,3)+nu(0,4.8,4)+nu(-3.8,-3.5,5)+nu(3.8,.8,5)+nu(-2.6,-9.5,6)+nu(2.75,-9.5,6)+nu(.35,-6.2,7)+nu(-3.1,-.3,8)+nu(-2.2,10,9);
+q('plano').querySelector('svg').innerHTML=s;
+}</script>
+<script src="logo.js"></script>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+<script type="module" src="escena.js"></script>
+</body></html>
